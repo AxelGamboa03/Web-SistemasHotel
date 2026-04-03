@@ -1,0 +1,21 @@
+# PHP / Composer
+vendor/
+frontend/rs_habitacion/vendor/
+
+# Node.js
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

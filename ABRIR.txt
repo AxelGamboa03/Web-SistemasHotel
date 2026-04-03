@@ -1,0 +1,4 @@
+NOMBRE DE LA BASE DE DATOS :sistemahotel
+USUARIO: admin@gmail.com
+CONTRASEÑA:11111
+Contáctame : unprogramadorrmas@gmail.com
